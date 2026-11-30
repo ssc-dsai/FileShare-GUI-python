@@ -1,8 +1,8 @@
-# Classification/2_Classification.py
+# classification/2_classification.py
 # Phase 2 – Classification
 #
-#   python Classification/2_Classification.py --embedder minilm
-#   python Classification/2_Classification.py --embedder qwen3
+#   python classification/2_classification.py --embedder minilm
+#   python classification/2_classification.py --embedder qwen3
 
 from __future__ import annotations
 

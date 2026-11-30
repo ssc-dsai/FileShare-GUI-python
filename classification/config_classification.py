@@ -13,7 +13,7 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 # ---------------------------------------------------------------------------
 # Hierarchy (FCP)
 # ---------------------------------------------------------------------------
-HIERARCHY_CSV = PROJECT_ROOT / "Resources-Sources" / "fcp_CSV-UTF.csv"
+HIERARCHY_CSV = PROJECT_ROOT / "resources_sources" / "fcp_CSV-UTF.csv"
 
 # ---------------------------------------------------------------------------
 # Matching thresholds (MiniLM cosine)

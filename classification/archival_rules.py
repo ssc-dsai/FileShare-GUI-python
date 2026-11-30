@@ -3,9 +3,9 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from project_config import PROJECT_ROOT
+from project_config import RESOURCES_DIR
 
-RULES_PATH = PROJECT_ROOT / "Resources-Sources" / "archival_rules.txt"
+RULES_PATH = RESOURCES_DIR / "archival_rules.txt"
 
 
 def load_archival_rules(path: Path | None = None) -> list[tuple[str, str, str]]:

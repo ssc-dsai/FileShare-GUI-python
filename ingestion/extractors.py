@@ -32,7 +32,7 @@ except ImportError:
     Presentation = None
 
 try:
-    from Ingestion.office_legacy import extract_legacy_office
+    from ingestion.office_legacy import extract_legacy_office
 except ImportError:
     extract_legacy_office = None
 

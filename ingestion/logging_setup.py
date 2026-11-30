@@ -1,4 +1,4 @@
-# Ingestion/logging_setup.py
+# ingestion/logging_setup.py
 """
 Configures logging for the ingestion pipeline.
 - File: DEBUG+ (detailed output for troubleshooting)
@@ -11,7 +11,7 @@ from pathlib import Path
 
 # Prefer absolute import so it works with runpy.run_path
 try:
-    from Ingestion.config_Ingestion import CREATE_PER_DOC_LOGS
+    from ingestion.config_Ingestion import CREATE_PER_DOC_LOGS
 except ImportError:
     CREATE_PER_DOC_LOGS = False
 

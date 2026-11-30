@@ -123,7 +123,7 @@ def run_dedup_delete(
 
 
 def run_ingestion() -> Result:
-    return _capture_sub("Ingestion/1_Ingestion.py")
+    return _capture_sub("ingestion/1_ingestion.py")
 
 
 def run_classification(embedder_key: str = "minilm") -> Result:
@@ -131,7 +131,7 @@ def run_classification(embedder_key: str = "minilm") -> Result:
     if key not in ("minilm", "qwen3", "qwen3_4b"):
         key = "minilm"
     return _capture_sub(
-        "Classification/2_Classification.py",
+        "classification/2_classification.py",
         ["--embedder", key],
     )
 
