@@ -20,13 +20,13 @@ DOCS_ROOT = _path_from_env("DOCS_ROOT", Path(r"C:\Documents"))
 # INDEPENDENT ABSOLUTE PATHS
 # ──────────────────────────────────────────────────────────────────
 
-SOURCE_DOCS_DIR = _path_from_env("SOURCE_DOCS", DOCS_ROOT / "Synthetic_Docs")
+SOURCE_DOCS_DIR = _path_from_env("SOURCE_DOCS", DOCS_ROOT / "synthetic_docs")
 
 EXTRACTED_TEXTS_DIR = _path_from_env("EXTRACTED_TEXTS", DOCS_ROOT / "extracted_texts")
 
 CLASSIFICATION_RESULTS_DIR = _path_from_env("CLASSIFICATION_RESULTS", DOCS_ROOT / "classification_results")
 
-DEDUPS_DIR = _path_from_env("DEDUPS", DOCS_ROOT / "Dedups")
+DEDUPS_DIR = _path_from_env("DEDUPS", DOCS_ROOT / "dedups")
 
 INJECTED_METADATA_DIR = _path_from_env("INJECTED_METADATA", DOCS_ROOT / "injected_metadata")
 
@@ -60,8 +60,6 @@ def metadata_dirs_for(embedder_key: str) -> dict:
 # LOCAL MODELS (fully offline) — load ONLY the selected embedder
 # ──────────────────────────────────────────────────────────────────
 MODELS_DIR = _path_from_env("MODELS_DIR", DOCS_ROOT / "models")
-
-
 
 
 EMBEDDING_MODEL_MINILM_PATH = _path_from_env(
@@ -138,7 +136,7 @@ def resolve_embedder(key: str) -> dict:
 # RESOURCE FILES (travel with the project)
 # ──────────────────────────────────────────────────────────────────
 PROJECT_ROOT = Path(__file__).parent.resolve()
-RESOURCES_DIR = PROJECT_ROOT / "Resources-Sources"
+RESOURCES_DIR = PROJECT_ROOT / "resources_sources"
 
 HIERARCHY_CSV = RESOURCES_DIR / "fcp_CSV-UTF.csv"
 DOC_TYPE_DICT = RESOURCES_DIR / "Doc_Type_Dictionary.txt"

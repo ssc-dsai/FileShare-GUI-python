@@ -17,10 +17,9 @@ from project_config import (
     SOURCE_DOCS_DIR,
     PLACEHOLDERS_QWEN3_4B_DIR,
     INJECTED_QWEN3_4B_DIR,
+    RESOURCES_DIR
 )
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
-RESOURCES_DIR = PROJECT_ROOT / "Resources-Sources"
 FCP_CACHE_DIR = CLASSIFICATION_RESULTS_DIR / "embedding_cache"
 
 
