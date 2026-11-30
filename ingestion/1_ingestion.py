@@ -1,6 +1,6 @@
-# Ingestion/1_Ingestion.py
+# ingestion/1_ingestion.py
 # Launched from Gradio via backend.runners.run_ingestion()
-# Or manually: python Ingestion/1_Ingestion.py
+# Or manually: python ingestion/1_ingestion.py
 
 import gc
 import os
@@ -19,9 +19,9 @@ from project_config import (
 )
 
 # ── Absolute package imports (works with runpy.run_path) ──
-from Ingestion.logging_setup import setup_summary_logger
-from Ingestion.utils_Ingestion import get_safe_txt_path, save_text_to_file, normalize_text
-from Ingestion.extractors import extract_text_from_file
+from ingestion.logging_setup import setup_summary_logger
+from ingestion.utils_Ingestion import get_safe_txt_path, save_text_to_file, normalize_text
+from ingestion.extractors import extract_text_from_file
 
 # ── Ingestion-specific settings ─────────────────
 LOGS_PATH = OUTPUT_PATH / "logs"
